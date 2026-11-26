@@ -1,0 +1,34 @@
+// Capa decorativa detrás del contenido del Hero.
+// pointer-events: none → los links/botones del Hero siguen siendo clickeables;
+// el cursor se escucha a nivel window desde HeroCanvas.tsx.
+.wrapper {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+// Glow radial. Se mueve con transform (lo setea HeroCanvas.tsx), que es
+// de las pocas propiedades que el navegador anima sin recalcular layout.
+.glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--color-accent) 28%, transparent) 0%,
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-standard);
+  will-change: transform, opacity;
+}
