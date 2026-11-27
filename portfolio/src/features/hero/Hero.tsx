@@ -14,10 +14,9 @@ export function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, ease: 'easeOut' }}
       >
-        <p className={styles.kicker}>Frontend Developer</p>
+        <p className={styles.kicker}>Software Engineer | Full-Stack Developer</p>
         <h1 className={styles.title}>
-          {/* Placeholder — el mensaje real lo definimos con el copy */}
-          Tu frase de apertura aquí.
+          Guillermo Muñoz
         </h1>
         <p className={styles.lead}>Una o dos líneas sobre lo que construís.</p>
         <a href="#projects" className={styles.cta}>
